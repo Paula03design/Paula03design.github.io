@@ -21,11 +21,10 @@ This portfolio describes experience at a high level and does not include confide
 
 The projects below are practice demonstrations built with fictional or illustrative information. They are not JPMorgan Chase work, client projects, or claims of production experience.
 
-1. **[Operations KPI Tracker](projects/operations-kpi-tracker/README.md)** — sample operational metrics, data review, and reporting workflow.
 2. **[Virtual Assistant Task Tracker](projects/va-task-tracker/README.md)** — task intake, priorities, due dates, status tracking, and follow-up.
 3. **[Travel Research & Itinerary](projects/travel-itinerary/README.md)** — a structured travel research and itinerary-planning example.
 
-Each project folder includes sample data and suggested next steps for completing the work in Excel or another suitable tool.
+Each featured project includes a brief, sample information, and suggested next steps for developing the work further.
 
 ## Skills and tools
 
