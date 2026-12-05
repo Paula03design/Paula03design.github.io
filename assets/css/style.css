@@ -455,3 +455,13 @@ footer { background: #1b1a17; color: #aaa49a; text-align: center; padding: 22px 
  #projects .travel-project-featured details.expandable-project-card .project-visual { height:190px !important; }
  #projects .travel-project-featured .travel-photo-gallery img { height:125px; }
 }
+
+
+/* Native details behavior: keep expandable content hidden until its card is opened.
+   The generic .project-expanded display rule otherwise overrides the browser default. */
+#projects details.expandable-project-card:not([open]) > .project-expanded {
+  display:none !important;
+}
+#projects details.expandable-project-card[open] > .project-expanded {
+  display:block !important;
+}
