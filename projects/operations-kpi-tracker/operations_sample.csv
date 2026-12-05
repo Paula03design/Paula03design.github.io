@@ -1,0 +1,7 @@
+Month,Team,Work_Received,Work_Completed,Quality_Reviewed,Quality_Passed,Service_Level_Target_Pct,Service_Level_Achieved_Pct,Attendance_Pct
+2026-01,Team A,820,798,120,114,95,94,98
+2026-02,Team A,860,842,130,126,95,96,97
+2026-03,Team A,910,887,140,133,95,95,99
+2026-04,Team A,890,876,135,130,95,96,98
+2026-05,Team A,940,918,145,139,95,94,97
+2026-06,Team A,970,951,150,146,95,97,99
