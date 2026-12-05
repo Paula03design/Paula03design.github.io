@@ -1,46 +1,91 @@
-# Joriz Pauline Nebrija | Operations & Remote Support Portfolio
+# Joriz Pauline Nebrija
+### Operations · Remote Support · Virtual Assistance
 
-Welcome to my professional portfolio. I bring 10+ years of banking experience, including team leadership, operational coordination, service quality, and process-driven work. I am exploring corporate remote roles and virtual assistant opportunities where accuracy, organization, communication, and dependable follow-through matter.
+A professional portfolio showcasing practical work samples in operations support, administrative coordination, research, reporting, and travel planning.
 
-**Portfolio website:** https://paula03design.github.io/  
-**LinkedIn:** https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/  
-**Email:** JorizPaulineNebrija@yahoo.com
+<p align="center">
+  <a href="https://paula03design.github.io/"><strong>VIEW LIVE PORTFOLIO</strong></a>
+  &nbsp; · &nbsp;
+  <a href="https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/">LinkedIn</a>
+  &nbsp; · &nbsp;
+  <a href="mailto:jorizpaulinenebrija@yahoo.com">Email</a>
+</p>
 
-## Professional focus
+---
 
-- **Corporate remote support:** operations coordination, administrative support, reporting, documentation, quality checks, and team support.
-- **Virtual assistance:** data entry, spreadsheet organization, online research, travel planning, presentation support, and SEO fundamentals.
+## Professional profile
 
-## Professional background
+I bring 10+ years of experience in banking and contact-center operations, including team leadership, operational coordination, performance monitoring, process updates, and service quality. I have experience leading a team of 18 specialists in a structured, service-focused environment.
 
-Banking operations supervisor with 10+ years in financial services and experience leading a team of 18 specialists. My work requires attention to detail, confidentiality, adherence to procedures, clear communication, and consistent service standards.
+I am interested in corporate remote opportunities and virtual assistant roles where accuracy, confidentiality, organization, and dependable follow-through are essential.
 
-This portfolio describes experience at a high level and does not include confidential employer, employee, or customer information. Add exact employment dates and verified achievements to your resume before applying.
+## Portfolio focus
 
-## Sample projects
+| Corporate remote support | Virtual assistant support |
+|---|---|
+| Operations coordination | Administrative assistance |
+| Reporting and documentation | Email and task organization |
+| Quality monitoring | Online research and data entry |
+| Process support | Travel research and itinerary planning |
+| Team and service support | Presentation and spreadsheet support |
 
-The projects below are practice demonstrations built with fictional or illustrative information. They are not JPMorgan Chase work, client projects, or claims of production experience.
+## Featured projects
 
-2. **[Virtual Assistant Task Tracker](projects/va-task-tracker/README.md)** — task intake, priorities, due dates, status tracking, and follow-up.
-3. **[Travel Research & Itinerary](projects/travel-itinerary/README.md)** — a structured travel research and itinerary-planning example.
+These are portfolio practice demonstrations using fictional or illustrative scenarios. They are not client engagements or representations of confidential employer work.
 
-Each featured project includes a brief, sample information, and suggested next steps for developing the work further.
+### 1. Remote-Work Niche Market Research
+A comparative research project reviewing 10 remote-work niches across global and Philippine markets, with a transparent scoring framework and source limitations.
+
+- [Open the project README](projects/remote-work-niche-research/README.md)
+- [Read the full research report](https://agent.tinyfish.ai/research/01a24503-e832-7742-b371-09a431cd5597)
+
+### 2. Travel Research & Itinerary
+A Travel VA workflow example covering client intake, destination research, cruise comparisons, travel administration, and itinerary preparation.
+
+- [Open the project README](projects/travel-itinerary/README.md)
+
+### 3. Virtual Assistant Task Tracker
+A sample task-management workflow for organizing requests, priorities, due dates, progress, and follow-ups.
+
+- [Open the project README](projects/va-task-tracker/README.md)
+- [View the sample task data](projects/va-task-tracker/va_tasks_sample.csv)
 
 ## Skills and tools
 
-- **Operations:** team coordination, quality monitoring, process adherence, customer service, issue follow-up, confidentiality.
-- **Data and reporting:** Microsoft Excel (self-assessed intermediate), data organization, basic analysis, PowerPoint.
-- **Digital and VA:** Canva, ChatGPT, online research, data entry, travel planning, SEO fundamentals.
-- **Developing:** Tableau (beginner), dashboard design, advanced spreadsheet techniques, remote collaboration workflows.
+- **Operations:** team coordination, quality monitoring, process adherence, customer service, issue follow-up, confidentiality
+- **Reporting:** Microsoft Excel (intermediate), data organization, PowerPoint, basic analysis
+- **Digital support:** Canva, ChatGPT, online research, data entry, travel planning, SEO fundamentals
+- **Developing skills:** Tableau (beginner), dashboard design, advanced spreadsheet techniques, remote collaboration workflows
 
-I aim to represent my skill levels accurately and update this list as I complete more work samples and training.
+## Repository structure
 
-## Repository contents
+```
+.
+├── index.html
+├── assets/
+│   ├── css/
+│   │   └── style.css
+│   ├── images/
+│   └── js/
+└── projects/
+    ├── remote-work-niche-research/
+    ├── travel-itinerary/
+    ├── va-task-tracker/
+    └── operations-kpi-tracker/
+```
 
-- `index.html` — portfolio website
-- `assets/css/style.css` — responsive neutral-and-gold design
-- `projects/` — sample project briefs and fictional datasets
+The live website is built with HTML and CSS, with supporting project documentation and sample data stored in the repository.
 
-## Important note
+## Important notes
 
-Sample datasets and scenarios are fictional and created for portfolio practice. They should not be interpreted as actual business results or client engagements.
+- Sample tasks, scenarios, and datasets are fictional and intended for demonstration.
+- Research scores are comparative assessments within the stated project methodology; they are not job counts, salary guarantees, or universal rankings.
+- No confidential employer, employee, customer, or client information is included.
+- Skill levels are described conservatively and can be updated as further training and project work are completed.
+
+---
+
+<p align="center">
+  <strong>Thank you for visiting.</strong><br>
+  <a href="https://paula03design.github.io/">Explore the portfolio</a>
+</p>
