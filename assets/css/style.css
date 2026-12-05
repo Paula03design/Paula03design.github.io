@@ -412,3 +412,46 @@ footer { background: #1b1a17; color: #aaa49a; text-align: center; padding: 22px 
  #projects .travel-photo-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
  #projects .travel-photo-gallery img { height:105px; }
 }
+
+
+/* Travel VA featured section sits below the two-column project grid */
+#projects .travel-project-featured {
+  margin-top:28px;
+  padding:24px;
+  background:#fff;
+  border:1px solid var(--line);
+  box-shadow:0 6px 22px rgba(43,37,25,.045);
+}
+#projects .travel-featured-heading { margin:0 0 18px; max-width:720px; }
+#projects .travel-featured-heading .project-label { margin:0 0 6px; }
+#projects .travel-featured-heading h3 { margin:0 0 7px; font:600 1.55rem/1.25 var(--heading); }
+#projects .travel-featured-heading p { margin:0; color:var(--muted); font-size:.9rem; line-height:1.55; }
+#projects .travel-project-featured details.expandable-project-card {
+  display:block !important; width:100% !important; border:0 !important; box-shadow:none !important; background:transparent !important;
+}
+#projects .travel-project-featured details.expandable-project-card > summary.project-card-summary {
+  grid-template-columns:minmax(230px,34%) minmax(0,1fr) !important;
+  min-height:250px !important; padding:0 !important; gap:26px !important;
+}
+#projects .travel-project-featured details.expandable-project-card .project-visual {
+  height:230px !important;
+}
+#projects .travel-project-featured .project-expanded {
+  padding:18px 0 0 !important; margin:0 !important; border-top:1px solid var(--line);
+}
+#projects .travel-project-featured .travel-photo-gallery {
+  grid-template-columns:repeat(4,minmax(0,1fr)); gap:14px; margin:18px 0 8px;
+}
+#projects .travel-project-featured .travel-photo-gallery img { height:155px; }
+#projects .travel-project-featured .travel-photo-gallery figcaption { font-size:.75rem; padding:9px 10px; }
+@media(max-width:760px) {
+ #projects .travel-project-featured { padding:18px; }
+ #projects .travel-project-featured details.expandable-project-card > summary.project-card-summary { grid-template-columns:160px minmax(0,1fr) !important; min-height:190px !important; }
+ #projects .travel-project-featured details.expandable-project-card .project-visual { height:160px !important; }
+ #projects .travel-project-featured .travel-photo-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); }
+}
+@media(max-width:480px) {
+ #projects .travel-project-featured details.expandable-project-card > summary.project-card-summary { grid-template-columns:1fr !important; }
+ #projects .travel-project-featured details.expandable-project-card .project-visual { height:190px !important; }
+ #projects .travel-project-featured .travel-photo-gallery img { height:125px; }
+}
