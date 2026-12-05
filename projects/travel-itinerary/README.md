@@ -89,6 +89,19 @@ These are useful starting points, not a universal popularity ranking. Match the 
 
 *Image: Princess Cruises.*
 
+### More destination inspiration
+
+| Caribbean beach escapes | Cruise holidays |
+|---|---|
+| ![Tropical beach resort](https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=900&q=85) | ![Cruise ship at sea](https://images.unsplash.com/photo-1544551763-46a013bb70d5?auto=format&fit=crop&w=900&q=85) |
+| Island and ocean scenery | Ship-based vacation inspiration |
+
+| Ocean and island scenery | Scenic nature escapes |
+|---|---|
+| ![Ocean coastline](https://images.unsplash.com/photo-1518837695005-2083093ee35b?auto=format&fit=crop&w=900&q=85) | ![Mountain landscape](https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=85) |
+
+*Additional illustrative destination photography. Confirm image licensing/usage rights before reusing images in commercial client materials.*
+
 - **Mediterranean / Adriatic:** historic cities, coastal towns, food, and cultural excursions.
 - **Alaska:** scenic cruising, nature, photography, and wildlife experiences.
 - **Japan / East Asia:** city exploration, culture, food, and seasonal itineraries.
