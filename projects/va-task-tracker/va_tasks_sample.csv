@@ -1,0 +1,6 @@
+Task_ID,Request_Date,Client,Task,Priority,Due_Date,Status,Next_Action
+VA-001,2026-12-01,Sample Client A,Organize supplier contact list,High,2026-12-06,In Progress,Check duplicate entries
+VA-002,2026-12-02,Sample Client A,Research three software options,Medium,2026-12-08,Not Started,Compare pricing and features
+VA-003,2026-12-02,Sample Client B,Format weekly expense sheet,High,2026-12-05,In Progress,Review missing receipts
+VA-004,2026-12-03,Sample Client B,Draft meeting agenda,Low,2026-12-09,Not Started,Confirm meeting objectives
+VA-005,2026-12-03,Sample Client A,Update FAQ document,Medium,2026-12-07,Completed,Send completion note
