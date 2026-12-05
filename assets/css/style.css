@@ -258,115 +258,145 @@ footer { background: #1b1a17; color: #aaa49a; text-align: center; padding: 22px 
 @media(max-width:650px){ .project-visual { height:132px; } }
 
 
-/* Compact horizontal portfolio rows — thumbnail left, project details right */
-#projects .project-grid { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); }
-#projects .project-card { display: grid; grid-template-columns: 88px minmax(0,1fr); align-items: center; gap: 16px; min-height: 0; padding: 17px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; box-shadow: none; transition: background .18s ease; }
-#projects .project-card:hover { transform: none; background: rgba(255,255,255,.55); box-shadow: none; }
-#projects .project-visual { width: 84px; height: 68px; margin: 0; padding: 7px; border-radius: 9px; box-shadow: 0 2px 8px rgba(20,20,20,.10); }
-#projects .project-visual.travel-visual { padding: 0; }
-#projects .project-card-content { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
-#projects .project-label { font-size: .58rem; margin: 0 0 3px; letter-spacing: .13em; }
-#projects .project-card h3 { font: 600 1.12rem/1.25 var(--heading); margin: 0 0 4px; }
-#projects .project-card p { font-size: .82rem; line-height: 1.5; margin: 0; flex: initial; }
-#projects .project-card .tag-row { gap: 5px; margin: 8px 0 7px; }
-#projects .project-card .tag-row span { padding: 3px 6px; font-size: .62rem; }
-#projects .project-card .text-link { font-size: .78rem; }
-#projects .visual-top { font-size: .38rem; }
-#projects .visual-top b { font-size: .36rem; }
-#projects .visual-metrics { gap: 3px; margin-top: 7px; }
-#projects .visual-metrics i { padding: 3px; }
-#projects .visual-metrics b { font-size: .7rem; }
-#projects .visual-metrics small { font-size: .32rem; }
-#projects .visual-spark { height: 12px; gap: 3px; margin-top: 4px; }
-#projects .task-line { margin-top: 4px; padding: 3px 4px; gap: 4px; font-size: .39rem; }
-#projects .task-line b { font-size: .3rem; }
-#projects .task-line i { width: 5px; height: 5px; }
-#projects .travel-stamp { top: 5px; right: 5px; padding: 4px 5px; font-size: .42rem; }
-#projects .travel-caption { bottom: 5px; left: 6px; font-size: .36rem; }
-#projects .research-bars { height: 39px; gap: 5px; margin: 5px 4px 0; }
-#projects .research-labels { font-size: .32rem; margin-top: 2px; }
-@media (max-width: 600px) {
-  #projects .project-card { grid-template-columns: 76px minmax(0,1fr); gap: 12px; padding: 14px 0; }
-  #projects .project-visual { width: 72px; height: 62px; }
-  #projects .project-card h3 { font-size: 1rem; }
-  #projects .project-card p { font-size: .77rem; }
-}
 
-/* Final project showcase layout: consistent thumbnails and full-width rows */
-#projects .project-grid { display:grid !important; grid-template-columns:1fr !important; gap:0 !important; width:100%; }
-#projects .project-card { display:grid !important; grid-template-columns:112px minmax(0,1fr) !important; align-items:center !important; gap:20px !important; width:100%; min-width:0; min-height:0 !important; padding:20px 0 !important; border:0 !important; border-bottom:1px solid var(--line) !important; background:transparent !important; }
-#projects .project-visual { display:block; width:112px !important; height:84px !important; margin:0 !important; padding:9px !important; border-radius:8px !important; overflow:hidden; }
-#projects .project-visual.travel-visual { padding:0 !important; }
-#projects .project-visual.travel-visual img { width:100%; height:100%; object-fit:cover; display:block; }
-#projects .project-card-content { display:flex; flex-direction:column; align-items:flex-start; min-width:0; }
-#projects .project-label { margin:0 0 4px !important; font-size:.62rem !important; }
-#projects .project-card h3 { margin:0 0 5px !important; font-size:1.18rem !important; line-height:1.3 !important; }
-#projects .project-card p { margin:0 !important; font-size:.86rem !important; line-height:1.55 !important; }
-#projects .project-card .tag-row { margin:9px 0 7px !important; }
-#projects .project-card .text-link { font-size:.82rem !important; }
-#projects .mini-kpi .visual-metrics { margin-top:9px !important; }
-#projects .mini-kpi .visual-metrics b { font-size:.85rem !important; }
-#projects .mini-kpi .visual-metrics small { font-size:.4rem !important; }
-#projects .mini-kpi .visual-spark { height:15px !important; }
-#projects .mini-tasks .task-line { margin-top:6px !important; padding:4px 6px !important; font-size:.5rem !important; }
-#projects .mini-tasks .task-line b { font-size:.38rem !important; }
-#projects .mini-research .research-bars { height:46px !important; margin-top:8px !important; }
-#projects .travel-stamp { font-size:.48rem !important; }
-#projects .travel-caption { font-size:.42rem !important; }
-@media(max-width:600px) {
- #projects .project-card { grid-template-columns:88px minmax(0,1fr) !important; gap:13px !important; padding:16px 0 !important; }
- #projects .project-visual { width:88px !important; height:72px !important; }
- #projects .project-card h3 { font-size:1.03rem !important; }
- #projects .project-card p { font-size:.78rem !important; }
+/* Project showcase — two spacious, expandable cards */
+#projects .project-grid.expandable-project-grid {
+  display:grid !important;
+  grid-template-columns:repeat(2,minmax(0,1fr)) !important;
+  gap:24px !important;
+  width:100% !important;
+  align-items:start;
+  border:0 !important;
 }
-
-/* Two-column expandable project showcase */
-#projects .project-grid.expandable-project-grid { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; gap:22px !important; align-items:start; width:100%; border:0; }
-#projects .expandable-project-card { display:block !important; min-width:0; min-height:0 !important; padding:0 !important; border:1px solid var(--line) !important; background:#fff !important; overflow:hidden; box-shadow:0 5px 18px rgba(43,37,25,.045); transition:box-shadow .2s ease, transform .2s ease; }
-#projects .expandable-project-card:hover { transform:translateY(-3px); box-shadow:0 12px 28px rgba(43,37,25,.09); }
-#projects .project-card-summary { display:grid; grid-template-columns: minmax(115px, 38%) minmax(0,1fr); gap:18px; align-items:center; padding:20px; cursor:pointer; list-style:none; min-height:190px; }
-#projects .project-card-summary::-webkit-details-marker { display:none; }
-#projects .project-card-summary::marker { content:""; }
-#projects .project-card-summary .project-visual { width:100% !important; height:145px !important; margin:0 !important; padding:12px !important; border-radius:5px !important; }
-#projects .project-card-summary .travel-visual { padding:0 !important; }
-#projects .project-card-summary .travel-visual img { width:100%; height:100%; object-fit:cover; display:block; }
-#projects .project-card-content { min-width:0; display:flex; flex-direction:column; align-items:flex-start; }
-#projects .project-card-content .project-label { margin:0 0 7px !important; font-size:.62rem !important; }
-#projects .project-card-content h3 { margin:0 0 8px !important; font-size:1.3rem !important; line-height:1.25 !important; }
-#projects .project-card-content p { margin:0 !important; font-size:.85rem !important; line-height:1.55 !important; }
-#projects .expand-hint { display:flex; justify-content:space-between; align-items:center; gap:10px; width:100%; margin-top:13px; padding-top:10px; border-top:1px solid var(--line); color:var(--gold-dark); font-size:.76rem; font-weight:700; }
-#projects .expand-icon { font-size:1.1rem; line-height:1; transition:transform .2s ease; }
+#projects details.expandable-project-card {
+  display:block !important;
+  width:100% !important;
+  min-width:0 !important;
+  max-width:none !important;
+  margin:0 !important;
+  padding:0 !important;
+  border:1px solid var(--line) !important;
+  background:#fff !important;
+  overflow:hidden !important;
+  box-sizing:border-box !important;
+  box-shadow:0 6px 22px rgba(43,37,25,.06);
+  transition:box-shadow .2s ease, transform .2s ease;
+}
+#projects details.expandable-project-card:hover {
+  transform:translateY(-3px);
+  box-shadow:0 14px 30px rgba(43,37,25,.1);
+}
+#projects details.expandable-project-card > summary.project-card-summary {
+  display:grid !important;
+  grid-template-columns:minmax(125px,40%) minmax(0,1fr) !important;
+  gap:18px !important;
+  align-items:center !important;
+  width:100% !important;
+  min-width:0 !important;
+  min-height:230px !important;
+  padding:20px !important;
+  box-sizing:border-box !important;
+  list-style:none !important;
+  cursor:pointer;
+}
+#projects details.expandable-project-card > summary.project-card-summary::-webkit-details-marker { display:none; }
+#projects details.expandable-project-card > summary.project-card-summary::marker { content:""; }
+#projects details.expandable-project-card .project-visual {
+  display:block !important;
+  width:100% !important;
+  height:185px !important;
+  min-width:0 !important;
+  margin:0 !important;
+  padding:12px !important;
+  border-radius:7px !important;
+  box-sizing:border-box !important;
+  overflow:hidden !important;
+}
+#projects details.expandable-project-card .travel-visual { padding:0 !important; }
+#projects details.expandable-project-card .travel-visual img {
+  display:block;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+}
+#projects details.expandable-project-card .project-card-content {
+  display:flex !important;
+  flex-direction:column !important;
+  align-items:flex-start !important;
+  width:100% !important;
+  min-width:0 !important;
+  max-width:100% !important;
+  overflow-wrap:anywhere;
+}
+#projects details.expandable-project-card .project-label {
+  margin:0 0 8px !important;
+  font-size:.62rem !important;
+  letter-spacing:.13em;
+}
+#projects details.expandable-project-card .project-card-content h3 {
+  display:block;
+  width:100%;
+  margin:0 0 9px !important;
+  font-size:clamp(1.05rem,1.5vw,1.35rem) !important;
+  line-height:1.22 !important;
+  overflow-wrap:normal;
+  word-break:normal;
+}
+#projects details.expandable-project-card .project-card-content p {
+  display:block;
+  width:100%;
+  margin:0 !important;
+  font-size:.84rem !important;
+  line-height:1.55 !important;
+  overflow-wrap:break-word;
+}
+#projects .expand-hint {
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:10px;
+  width:100%;
+  margin-top:14px;
+  padding-top:10px;
+  border-top:1px solid var(--line);
+  color:var(--gold-dark);
+  font-size:.77rem;
+  font-weight:700;
+}
+#projects .expand-icon { font-size:1.1rem; transition:transform .2s ease; }
 #projects .expandable-project-card[open] .expand-icon { transform:rotate(45deg); }
-#projects .project-expanded { padding:0 20px 18px; margin-left:calc(38% + 38px); border-top:1px solid var(--line); }
-#projects .project-expanded .tag-row { margin:12px 0 8px !important; }
-#projects .project-expanded .text-link { font-size:.82rem; }
+#projects .project-expanded {
+  display:block;
+  margin:0 !important;
+  padding:0 20px 20px !important;
+  border-top:1px solid var(--line);
+  box-sizing:border-box;
+}
+#projects .project-expanded .tag-row { margin:14px 0 9px !important; }
+#projects .project-expanded .text-link { font-size:.84rem; }
 #projects .expandable-project-card[open] { border-color:#c6b58e !important; }
-@media(max-width:800px) {
- #projects .project-grid.expandable-project-grid { grid-template-columns:1fr !important; gap:16px !important; }
- #projects .project-card-summary { grid-template-columns:140px minmax(0,1fr); min-height:160px; }
- #projects .project-card-summary .project-visual { height:125px !important; }
- #projects .project-expanded { margin-left:178px; }
+#projects .mini-kpi .visual-metrics { margin-top:20px !important; }
+#projects .mini-kpi .visual-metrics b { font-size:1rem !important; }
+#projects .mini-kpi .visual-metrics small { font-size:.48rem !important; }
+#projects .mini-kpi .visual-spark { height:26px !important; }
+#projects .mini-tasks .task-line { margin-top:10px !important; padding:7px 8px !important; font-size:.62rem !important; }
+#projects .mini-tasks .task-line b { font-size:.43rem !important; }
+#projects .mini-research .research-bars { height:95px !important; margin-top:15px !important; }
+#projects .research-labels { font-size:.5rem !important; }
+#projects .travel-stamp { font-size:.62rem !important; }
+#projects .travel-caption { font-size:.55rem !important; }
+@media(max-width:760px) {
+  #projects .project-grid.expandable-project-grid { grid-template-columns:1fr !important; gap:18px !important; }
+  #projects details.expandable-project-card > summary.project-card-summary { grid-template-columns:150px minmax(0,1fr) !important; min-height:195px !important; }
+  #projects details.expandable-project-card .project-visual { height:155px !important; }
 }
-@media(max-width:520px) {
- #projects .project-card-summary { grid-template-columns:1fr; gap:13px; padding:15px; }
- #projects .project-card-summary .project-visual { height:150px !important; }
- #projects .project-card-content h3 { font-size:1.15rem !important; }
- #projects .project-expanded { margin-left:0; padding:0 15px 15px; }
-}
-
-
-/* Hard reset for expandable project cards (prevents legacy row-card grid rules leaking in) */
-#projects .project-grid.expandable-project-grid { display:grid !important; grid-template-columns:repeat(2,minmax(0,1fr)) !important; width:100% !important; gap:22px !important; }
-#projects details.expandable-project-card { display:block !important; position:relative; width:100% !important; max-width:none !important; min-width:0 !important; grid-column:auto !important; grid-row:auto !important; grid-template-columns:none !important; box-sizing:border-box !important; }
-#projects details.expandable-project-card > summary.project-card-summary { display:grid !important; width:100% !important; max-width:none !important; min-width:0 !important; box-sizing:border-box !important; grid-template-columns:minmax(110px,36%) minmax(0,1fr) !important; align-items:center !important; }
-#projects details.expandable-project-card > summary.project-card-summary > .project-card-content { width:100% !important; min-width:0 !important; }
-#projects details.expandable-project-card > .project-expanded { display:block; width:auto; min-width:0; box-sizing:border-box; }
-@media(max-width:800px) {
- #projects .project-grid.expandable-project-grid { grid-template-columns:1fr !important; }
- #projects details.expandable-project-card > summary.project-card-summary { grid-template-columns:125px minmax(0,1fr) !important; }
-}
-@media(max-width:520px) {
- #projects details.expandable-project-card > summary.project-card-summary { grid-template-columns:96px minmax(0,1fr) !important; gap:13px !important; padding:15px !important; }
- #projects details.expandable-project-card > summary.project-card-summary > .project-visual { width:96px !important; height:88px !important; }
- #projects details.expandable-project-card > .project-expanded { margin-left:0 !important; padding:0 15px 15px !important; }
+@media(max-width:480px) {
+  #projects details.expandable-project-card > summary.project-card-summary {
+    grid-template-columns:1fr !important;
+    gap:14px !important;
+    min-height:0 !important;
+    padding:16px !important;
+  }
+  #projects details.expandable-project-card .project-visual { height:190px !important; }
+  #projects .project-expanded { padding:0 16px 16px !important; }
 }
