@@ -256,3 +256,38 @@ footer { background: #1b1a17; color: #aaa49a; text-align: center; padding: 22px 
 .research-bars i { flex:1; max-width:28px; background:linear-gradient(180deg,#d5bb7d,#88744b); border-radius:3px 3px 0 0; }
 .research-labels { display:flex; justify-content:space-around; color:#aab4c8; font-size:.5rem; letter-spacing:.08em; margin-top:5px; }
 @media(max-width:650px){ .project-visual { height:132px; } }
+
+
+/* Compact horizontal portfolio rows — thumbnail left, project details right */
+#projects .project-grid { display: grid; grid-template-columns: 1fr; gap: 0; border-top: 1px solid var(--line); }
+#projects .project-card { display: grid; grid-template-columns: 88px minmax(0,1fr); align-items: center; gap: 16px; min-height: 0; padding: 17px 0; border: 0; border-bottom: 1px solid var(--line); background: transparent; box-shadow: none; transition: background .18s ease; }
+#projects .project-card:hover { transform: none; background: rgba(255,255,255,.55); box-shadow: none; }
+#projects .project-visual { width: 84px; height: 68px; margin: 0; padding: 7px; border-radius: 9px; box-shadow: 0 2px 8px rgba(20,20,20,.10); }
+#projects .project-visual.travel-visual { padding: 0; }
+#projects .project-card-content { min-width: 0; display: flex; flex-direction: column; align-items: flex-start; }
+#projects .project-label { font-size: .58rem; margin: 0 0 3px; letter-spacing: .13em; }
+#projects .project-card h3 { font: 600 1.12rem/1.25 var(--heading); margin: 0 0 4px; }
+#projects .project-card p { font-size: .82rem; line-height: 1.5; margin: 0; flex: initial; }
+#projects .project-card .tag-row { gap: 5px; margin: 8px 0 7px; }
+#projects .project-card .tag-row span { padding: 3px 6px; font-size: .62rem; }
+#projects .project-card .text-link { font-size: .78rem; }
+#projects .visual-top { font-size: .38rem; }
+#projects .visual-top b { font-size: .36rem; }
+#projects .visual-metrics { gap: 3px; margin-top: 7px; }
+#projects .visual-metrics i { padding: 3px; }
+#projects .visual-metrics b { font-size: .7rem; }
+#projects .visual-metrics small { font-size: .32rem; }
+#projects .visual-spark { height: 12px; gap: 3px; margin-top: 4px; }
+#projects .task-line { margin-top: 4px; padding: 3px 4px; gap: 4px; font-size: .39rem; }
+#projects .task-line b { font-size: .3rem; }
+#projects .task-line i { width: 5px; height: 5px; }
+#projects .travel-stamp { top: 5px; right: 5px; padding: 4px 5px; font-size: .42rem; }
+#projects .travel-caption { bottom: 5px; left: 6px; font-size: .36rem; }
+#projects .research-bars { height: 39px; gap: 5px; margin: 5px 4px 0; }
+#projects .research-labels { font-size: .32rem; margin-top: 2px; }
+@media (max-width: 600px) {
+  #projects .project-card { grid-template-columns: 76px minmax(0,1fr); gap: 12px; padding: 14px 0; }
+  #projects .project-visual { width: 72px; height: 62px; }
+  #projects .project-card h3 { font-size: 1rem; }
+  #projects .project-card p { font-size: .77rem; }
+}
