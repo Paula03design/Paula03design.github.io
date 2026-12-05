@@ -1,60 +1,47 @@
-# Joriz Pauline Nebrija - SEO | Data Entry | Travel VA | Data Analysis Portfolio
+# Joriz Pauline Nebrija | Operations & Remote Support Portfolio
 
-Welcome! This repository contains the complete template for a professional, one-page data analysis portfolio website, hosted for free on GitHub Pages.
+Welcome to my professional portfolio. I bring 10+ years of banking experience, including team leadership, operational coordination, service quality, and process-driven work. I am exploring corporate remote roles and virtual assistant opportunities where accuracy, organization, communication, and dependable follow-through matter.
 
-## About This Portfolio Template
+**Portfolio website:** https://paula03design.github.io/  
+**LinkedIn:** https://www.linkedin.com/in/joriz-pauline-nebrija-7bb167383/  
+**Email:** JorizPaulineNebrija@yahoo.com
 
-This portfolio is designed to demonstrate skills in:
-- Data visualization and storytelling
-- Data modeling and analysis
-- Creating interactive, professional dashboards
-- Transforming complex data into actionable insights
+## Professional focus
 
-## 🚀 Projects
+- **Corporate remote support:** operations coordination, administrative support, reporting, documentation, quality checks, and team support.
+- **Virtual assistance:** data entry, spreadsheet organization, online research, travel planning, presentation support, and SEO fundamentals.
 
-This template is set up to showcase your best work. You can easily customize the project cards in the `index.html` file.
+## Professional background
 
-### Github Profile
-*Creating my own Github Profile without any experience, Claude, Github, ChatGPT, Canva and by following a tutorial.*
+Banking operations supervisor with 10+ years in financial services and experience leading a team of 18 specialists. My work requires attention to detail, confidentiality, adherence to procedures, clear communication, and consistent service standards.
 
-### Github Portfolio 
-*Creating my own Github Potfolio without any experience, Claude, Github, ChatGPT, Canva and by following a tutorial.*
+This portfolio describes experience at a high level and does not include confidential employer, employee, or customer information. Add exact employment dates and verified achievements to your resume before applying.
 
-### Coming Soon - My business Page 
-*I will be creating a Website for my own little business derived.*
+## Sample projects
 
+The projects below are practice demonstrations built with fictional or illustrative information. They are not JPMorgan Chase work, client projects, or claims of production experience.
 
-## 🛠️ Skills
+1. **[Operations KPI Tracker](projects/operations-kpi-tracker/README.md)** — sample operational metrics, data review, and reporting workflow.
+2. **[Virtual Assistant Task Tracker](projects/va-task-tracker/README.md)** — task intake, priorities, due dates, status tracking, and follow-up.
+3. **[Travel Research & Itinerary](projects/travel-itinerary/README.md)** — a structured travel research and itinerary-planning example.
 
-Update the `index.html` file to reflect your personal technical skillset. The template is organized into key categories:
+Each project folder includes sample data and suggested next steps for completing the work in Excel or another suitable tool.
 
-- **Data Visualization**: Tableau
-- **Data Analysis**: Excel, Powerpoint, etc.
-- **Tools**: ChatGPT, Claude, Canva etc.
+## Skills and tools
 
-## 💡 How to Use This Template
+- **Operations:** team coordination, quality monitoring, process adherence, customer service, issue follow-up, confidentiality.
+- **Data and reporting:** Microsoft Excel (self-assessed intermediate), data organization, basic analysis, PowerPoint.
+- **Digital and VA:** Canva, ChatGPT, online research, data entry, travel planning, SEO fundamentals.
+- **Developing:** Tableau (beginner), dashboard design, advanced spreadsheet techniques, remote collaboration workflows.
 
-Creating your own portfolio from this template is a simple, four-step process.
+I aim to represent my skill levels accurately and update this list as I complete more work samples and training.
 
-### 1. Create a New Repository from this Template
-Click the green **"Use this template"** button at the top of this repository page, then select **"Create a new repository"**.
+## Repository contents
 
-### 2. Name Your Repository for GitHub Pages
-This is the most important step. To turn your portfolio into a live website, you **must** name your new repository in the following format:
-`your-username.github.io`
-*(Replace `your-username` with your actual GitHub username.)*
+- `index.html` — portfolio website
+- `assets/css/style.css` — responsive neutral-and-gold design
+- `projects/` — sample project briefs and fictional datasets
 
-### 3. Customize Your Portfolio
-Open the `index.html` file and begin personalizing it. The file contains helpful `<!--💡UPDATE: ... -->` comments to guide you on where to change:
-- Your name and title
-- Social media links
-- The "About Me" section
-- Your project titles, descriptions, and links
-- Your list of skills
+## Important note
 
-### 4. Add Your Files
-- Upload your profile photo and project preview images to the `assets/images/` folder.
-- Upload your CV (e.g., in PDF format) to the `assets/` folder.
-- Create your favicon and add it to the root folder.
-
-Once you commit your changes, your new portfolio website will be live at `https://your-username.github.io` within a few minutes!
+Sample datasets and scenarios are fictional and created for portfolio practice. They should not be interpreted as actual business results or client engagements.
